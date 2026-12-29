@@ -1,10 +1,10 @@
 :root {
-  --bg: #f7f4ef;
+  --bg: #cedbbc;
   --surface: #ffffff;
   --text: #1f1e1c;
-  --muted: #5c5852;
-  --accent: #9c4a2e;
-  --border: #e5dfd5;
+  --muted: #814989;
+  --accent: #814989;
+  --border: #814989;
   --radius: 12px;
   --max-width: 920px;
 }
@@ -71,10 +71,10 @@ h1 {
   width: 170px;
   aspect-ratio: 1 / 1;
   object-fit: cover;
-  object-position: center top;
+  object-position: center;
   flex-shrink: 0;
   border-radius: 50%;
-  border: 3px solid var(--bg);
+  border: 1.5px solid var(--accent);
   box-shadow: 0 8px 24px rgba(31, 30, 28, 0.08);
 }
 
