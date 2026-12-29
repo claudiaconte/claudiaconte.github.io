@@ -1,8 +1,119 @@
+:root {
+  --bg: #faf9f7;
+  --surface: #ffffff;
+  --text: #1c1b19;
+  --muted: #5c5852;
+  --accent: #2c4c3b;
+  --border: #e6e2dc;
+  --radius: 12px;
+  --max-width: 720px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
 body {
-  background-color: #1b3b2b;
-  color: #9caf88;
+  margin: 0;
+  padding: 3rem 1.25rem;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.65;
+  color: var(--text);
+  background-color: var(--bg);
+}
+
+body > * {
+  max-width: var(--max-width);
+  margin-left: auto;
+  margin-right: auto;
 }
 
 h1 {
-  color: #c2d1b2;
+  margin: 0 0 0.5rem;
+  font-size: clamp(2rem, 4vw, 2.6rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+}
+
+h1 + p {
+  margin: 0 0 2rem;
+  font-size: 1.1rem;
+  color: var(--muted);
+}
+
+img {
+  display: block;
+  width: min(190px, 48%);
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  margin: 0 auto 2.5rem;
+  border-radius: 50%;
+  border: 3px solid var(--surface);
+  box-shadow: 0 8px 24px rgba(28, 27, 25, 0.08);
+}
+
+h2 {
+  margin: 2.5rem auto 1rem;
+  padding-bottom: 0.45rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  border-bottom: 1px solid var(--border);
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+ul {
+  margin: 0 0 1.5rem;
+  padding: 1.25rem 1.5rem;
+  list-style: none;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+li {
+  padding: 0.55rem 0;
+}
+
+li + li {
+  border-top: 1px solid var(--border);
+}
+
+strong {
+  font-weight: 600;
+  color: var(--text);
+}
+
+a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--text);
+  text-decoration-thickness: 2px;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 2rem 1rem;
+  }
+
+  ul {
+    padding: 1rem 1.15rem;
+  }
 }
